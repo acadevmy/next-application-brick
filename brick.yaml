@@ -1,7 +1,7 @@
 name: nextjs_application_brick
 description: A brick which allows you to create a Next.JS application
 repository: https://github.com/acadevmy/next-application-brick
-version: 0.2.0
+version: 0.2.1
 
 environment:
   mason: ">=0.1.0-dev.57 <0.2.0"

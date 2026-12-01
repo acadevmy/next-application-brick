@@ -55,15 +55,13 @@ const ExpandableText = ({
       <div
         ref={textRef}
         id={textId}
-        className={expanded ? undefined : "overflow-hidden"}
+        className={
+          expanded ? undefined : "line-clamp-(--expandable-text-lines)"
+        }
         style={
           expanded
             ? undefined
-            : {
-                display: "-webkit-box",
-                WebkitLineClamp: lines,
-                WebkitBoxOrient: "vertical",
-              }
+            : ({ "--expandable-text-lines": lines } as React.CSSProperties)
         }
       >
         {children}

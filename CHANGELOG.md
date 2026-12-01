@@ -1,3 +1,13 @@
+# 0.2.1
+
+- Aggiornamenti patch/minor: Next.js e `eslint-config-next` 16.4.6,
+  `next-intl` ^4.16.2, Storybook ^10.6.9, `lucide-react` ^1.85.0, `shadcn`
+  ^4.23.1. TypeScript 7 ed ESLint 10 restano trattenuti (`typescript-eslint`
+  supporta TS <6.1, `@devmy/eslint-plugin` dichiara peer ESLint <=9).
+- `ExpandableText` usa l'utility `line-clamp-(--expandable-text-lines)` al
+  posto di `WebkitBoxOrient`, che csstype 3.2 segna come deprecato e che
+  faceva fallire `lint` (`@typescript-eslint/no-deprecated`).
+
 # 0.2.0
 
 - Template riallineato all'applicazione di riferimento: Next.js 16.4 (Cache
